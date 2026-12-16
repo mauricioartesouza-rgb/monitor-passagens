@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "rodada": 154,
+ "rodada": 155,
  "viagens": {
   "orlando": {
    "observacoes": [
@@ -1713,6 +1713,21 @@
       13500
      ],
      "link": "https://www.google.com/travel/flights?hl=en&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTA0LTE2agcIARIDR1JVcgcIARIDTUNPGh4SCjIwMjctMDUtMDFqBwgBEgNNQ09yBwgBEgNHUlVAAUABQAJIAXABmAEB&tfu=EgIIAQ"
+    },
+    {
+     "ida": "2026-12-20",
+     "volta": "2027-01-04",
+     "em": "2026-12-16T17:10-03:00",
+     "preco": 24096.0,
+     "companhias": "American",
+     "escalas": 1,
+     "duracao_min": 691,
+     "nivel_google": "high",
+     "faixa_tipica": [
+      11500,
+      18000
+     ],
+     "link": "https://www.google.com/travel/flights?hl=en&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTIwagcIARIDR1JVcgcIARIDTUNPGh4SCjIwMjctMDEtMDRqBwgBEgNNQ09yBwgBEgNHUlVAAUABQAJIAXABmAEB&tfu=EgIIAQ"
     }
    ],
    "recorde": {
@@ -3034,6 +3049,21 @@
       15500
      ],
      "link": "https://www.google.com/travel/flights?hl=en&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAyLTIzagcIARIDR1JVcgcIARIDTElTGh4SCjIwMjctMDMtMDVqBwgBEgNMSVNyBwgBEgNHUlVAAUABQAJIAXABmAEB&tfu=EgIIAQ"
+    },
+    {
+     "ida": "2027-01-20",
+     "volta": "2027-01-30",
+     "em": "2026-12-16T17:11-03:00",
+     "preco": 18288.0,
+     "companhias": "LATAM",
+     "escalas": 0,
+     "duracao_min": 570,
+     "nivel_google": "typical",
+     "faixa_tipica": [
+      14500,
+      23500
+     ],
+     "link": "https://www.google.com/travel/flights?hl=en&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTIwagcIARIDR1JVcgcIARIDTElTGh4SCjIwMjctMDEtMzBqBwgBEgNMSVNyBwgBEgNHUlVAAUABQAJIAXABmAEB&tfu=EgIIAQ"
     }
    ],
    "recorde": {
@@ -3492,6 +3522,21 @@
       10500
      ],
      "link": "https://www.google.com/travel/flights?hl=en&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAzLTA0agcIARIDR1JVcgcIARIDVVNIGh4SCjIwMjctMDMtMTFqBwgBEgNVU0hyBwgBEgNHUlVAAUABQAJIAXABmAEB&tfu=EgIIAQ"
+    },
+    {
+     "ida": "2027-02-16",
+     "volta": "2027-02-23",
+     "em": "2026-12-16T17:11-03:00",
+     "preco": 9815.0,
+     "companhias": "Aerolineas Argentinas",
+     "escalas": 1,
+     "duracao_min": 1190,
+     "nivel_google": "typical",
+     "faixa_tipica": [
+      8900,
+      13500
+     ],
+     "link": "https://www.google.com/travel/flights?hl=en&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAyLTE2agcIARIDR1JVcgcIARIDVVNIGh4SCjIwMjctMDItMjNqBwgBEgNVU0hyBwgBEgNHUlVAAUABQAJIAXABmAEB&tfu=EgIIAQ"
     }
    ],
    "recorde": {
@@ -3518,8 +3563,8 @@
  "ultimo_resumo": "2026-12-07",
  "varredura": {
   "orlando": {
-   "em": "2026-12-16T01:56-03:00",
-   "candidatos": 4,
+   "em": "2026-12-16T17:09-03:00",
+   "candidatos": 3,
    "por_mes": {
     "2026-12": {
      "ida": "2026-12-20",
@@ -3527,13 +3572,6 @@
      "preco_pp": 5794.0,
      "companhia": "DM",
      "escalas": 2
-    },
-    "2027-01": {
-     "ida": "2027-01-09",
-     "volta": "2027-01-20",
-     "preco_pp": 6676.0,
-     "companhia": "AV",
-     "escalas": 1
     },
     "2027-07": {
      "ida": "2027-07-31",
@@ -3558,21 +3596,21 @@
    }
   },
   "lisboa": {
-   "em": "2026-12-16T01:56-03:00",
-   "candidatos": 16,
+   "em": "2026-12-16T17:09-03:00",
+   "candidatos": 5,
    "por_mes": {
     "2027-01": {
      "ida": "2027-01-20",
      "volta": "2027-01-30",
-     "preco_pp": 6101.0,
+     "preco_pp": 6087.0,
      "companhia": "LA",
      "escalas": 0
     },
     "2027-02": {
-     "ida": "2027-02-18",
-     "volta": "2027-02-28",
-     "preco_pp": 3968.0,
-     "companhia": "AT",
+     "ida": "2027-02-22",
+     "volta": "2027-03-04",
+     "preco_pp": 4208.0,
+     "companhia": "CA",
      "escalas": 1
     },
     "2027-03": {
@@ -3592,7 +3630,7 @@
    }
   },
   "ushuaia": {
-   "em": "2026-12-16T01:56-03:00",
+   "em": "2026-12-16T17:09-03:00",
    "candidatos": 1,
    "por_mes": {
     "2026-12": {
