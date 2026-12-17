@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "rodada": 155,
+ "rodada": 156,
  "viagens": {
   "orlando": {
    "observacoes": [
@@ -3537,6 +3537,21 @@
       13500
      ],
      "link": "https://www.google.com/travel/flights?hl=en&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAyLTE2agcIARIDR1JVcgcIARIDVVNIGh4SCjIwMjctMDItMjNqBwgBEgNVU0hyBwgBEgNHUlVAAUABQAJIAXABmAEB&tfu=EgIIAQ"
+    },
+    {
+     "ida": "2027-04-10",
+     "volta": "2027-04-17",
+     "em": "2026-12-17T14:06-03:00",
+     "preco": 8597.0,
+     "companhias": "Aerolineas Argentinas",
+     "escalas": 1,
+     "duracao_min": 525,
+     "nivel_google": "typical",
+     "faixa_tipica": [
+      7800,
+      11500
+     ],
+     "link": "https://www.google.com/travel/flights?hl=en&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTA0LTEwagcIARIDR1JVcgcIARIDVVNIGh4SCjIwMjctMDQtMTdqBwgBEgNVU0hyBwgBEgNHUlVAAUABQAJIAXABmAEB&tfu=EgIIAQ"
     }
    ],
    "recorde": {
@@ -3563,7 +3578,7 @@
  "ultimo_resumo": "2026-12-07",
  "varredura": {
   "orlando": {
-   "em": "2026-12-16T17:09-03:00",
+   "em": "2026-12-17T14:05-03:00",
    "candidatos": 3,
    "por_mes": {
     "2026-12": {
@@ -3596,13 +3611,13 @@
    }
   },
   "lisboa": {
-   "em": "2026-12-16T17:09-03:00",
-   "candidatos": 5,
+   "em": "2026-12-17T14:05-03:00",
+   "candidatos": 6,
    "por_mes": {
     "2027-01": {
      "ida": "2027-01-20",
      "volta": "2027-01-30",
-     "preco_pp": 6087.0,
+     "preco_pp": 6086.0,
      "companhia": "LA",
      "escalas": 0
     },
@@ -3613,30 +3628,37 @@
      "companhia": "CA",
      "escalas": 1
     },
-    "2027-03": {
-     "ida": "2027-03-10",
-     "volta": "2027-03-20",
-     "preco_pp": 4069.0,
-     "companhia": "DT",
-     "escalas": 1
-    },
     "2027-07": {
      "ida": "2027-07-14",
      "volta": "2027-07-24",
      "preco_pp": 6782.0,
      "companhia": "TP",
      "escalas": 0
+    },
+    "2027-09": {
+     "ida": "2027-09-09",
+     "volta": "2027-09-19",
+     "preco_pp": 5630.0,
+     "companhia": "LA",
+     "escalas": 0
     }
    }
   },
   "ushuaia": {
-   "em": "2026-12-16T17:09-03:00",
-   "candidatos": 1,
+   "em": "2026-12-17T14:05-03:00",
+   "candidatos": 2,
    "por_mes": {
     "2026-12": {
      "ida": "2026-12-24",
      "volta": "2026-12-31",
      "preco_pp": 3688.0,
+     "companhia": "AR",
+     "escalas": 1
+    },
+    "2027-02": {
+     "ida": "2027-02-16",
+     "volta": "2027-02-23",
+     "preco_pp": 3589.0,
      "companhia": "AR",
      "escalas": 1
     }
