@@ -1,20 +1,20 @@
 # ✈️ Relatório de passagens
 
-_Atualizado em 2026-12-23 14:45-03:00 (horário de Brasília)_  
-_Período pesquisado: ida a partir de 24/12/2026, volta até 19/10/2027_
+_Atualizado em 2026-12-24 14:34-03:00 (horário de Brasília)_  
+_Período pesquisado: ida a partir de 25/12/2026, volta até 20/10/2027_
 
 ## Orlando
 
 GRU → MCO · 11 a 16 dias · qualquer data · 2 adultos + 1 criança
 
-**Menor preço já visto: R$ 9.820** (28/02/2027 → 15/03/2027, Avianca, visto em 2026-11-27) · [abrir](https://www.google.com/travel/flights?hl=en&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAyLTI4agcIARIDR1JVcgcIARIDTUNPGh4SCjIwMjctMDMtMTVqBwgBEgNNQ09yBwgBEgNHUlVAAUABQAJIAXABmAEB&tfu=EgIIAQ)
+**Menor preço já visto: R$ 9.633** (26/02/2027 → 10/03/2027, LATAM, visto em 2026-12-24) · [abrir](https://www.google.com/travel/flights?hl=en&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAyLTI2agcIARIDR1JVcgcIARIDTUNPGh4SCjIwMjctMDMtMTBqBwgBEgNNQ09yBwgBEgNHUlVAAUABQAJIAXABmAEB&tfu=EgIIAQ)
 
 ### Mais baratos conferidos no Google (últimos 14 dias)
 
 | Ida | Volta | Dias | Total | Companhia | Escalas | Google | Visto em |
 |---|---|---|---|---|---|---|---|
+| 26/02/2027 | 10/03/2027 | 12 | [R$ 9.633](https://www.google.com/travel/flights?hl=en&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAyLTI2agcIARIDR1JVcgcIARIDTUNPGh4SCjIwMjctMDMtMTBqBwgBEgNNQ09yBwgBEgNHUlVAAUABQAJIAXABmAEB&tfu=EgIIAQ) | LATAM | 0 | 🟡 normal | 2026-12-24 |
 | 02/03/2027 | 18/03/2027 | 16 | [R$ 10.695](https://www.google.com/travel/flights?hl=en&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAzLTAyagcIARIDR1JVcgcIARIDTUNPGh4SCjIwMjctMDMtMThqBwgBEgNNQ09yBwgBEgNHUlVAAUABQAJIAXABmAEB&tfu=EgIIAQ) | COPA | 1 | 🔴 alto | 2026-12-22 |
-| 26/02/2027 | 10/03/2027 | 12 | [R$ 10.704](https://www.google.com/travel/flights?hl=en&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAyLTI2agcIARIDR1JVcgcIARIDTUNPGh4SCjIwMjctMDMtMTBqBwgBEgNNQ09yBwgBEgNHUlVAAUABQAJIAXABmAEB&tfu=EgIIAQ) | COPA | 1 | 🟡 normal | 2026-12-21 |
 | 24/02/2027 | 07/03/2027 | 11 | [R$ 10.772](https://www.google.com/travel/flights?hl=en&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAyLTI0agcIARIDR1JVcgcIARIDTUNPGh4SCjIwMjctMDMtMDdqBwgBEgNNQ09yBwgBEgNHUlVAAUABQAJIAXABmAEB&tfu=EgIIAQ) | Avianca | 1 | 🔴 alto | 2026-12-12 |
 | 24/02/2027 | 08/03/2027 | 12 | [R$ 10.772](https://www.google.com/travel/flights?hl=en&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAyLTI0agcIARIDR1JVcgcIARIDTUNPGh4SCjIwMjctMDMtMDhqBwgBEgNNQ09yBwgBEgNHUlVAAUABQAJIAXABmAEB&tfu=EgIIAQ) | Avianca | 1 | 🔴 alto | 2026-12-12 |
 | 24/02/2027 | 09/03/2027 | 13 | [R$ 10.772](https://www.google.com/travel/flights?hl=en&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAyLTI0agcIARIDR1JVcgcIARIDTUNPGh4SCjIwMjctMDMtMDlqBwgBEgNNQ09yBwgBEgNHUlVAAUABQAJIAXABmAEB&tfu=EgIIAQ) | Avianca | 1 | 🔴 alto | 2026-12-13 |
@@ -23,20 +23,21 @@ GRU → MCO · 11 a 16 dias · qualquer data · 2 adultos + 1 criança
 | 12/03/2027 | 25/03/2027 | 13 | [R$ 11.233](https://www.google.com/travel/flights?hl=en&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAzLTEyagcIARIDR1JVcgcIARIDTUNPGh4SCjIwMjctMDMtMjVqBwgBEgNNQ09yBwgBEgNHUlVAAUABQAJIAXABmAEB&tfu=EgIIAQ) | COPA | 1 | 🔴 alto | 2026-12-11 |
 | 12/03/2027 | 23/03/2027 | 11 | [R$ 11.565](https://www.google.com/travel/flights?hl=en&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAzLTEyagcIARIDR1JVcgcIARIDTUNPGh4SCjIwMjctMDMtMjNqBwgBEgNNQ09yBwgBEgNHUlVAAUABQAJIAXABmAEB&tfu=EgIIAQ) | COPA | 1 | 🔴 alto | 2026-12-10 |
 | 05/03/2027 | 19/03/2027 | 14 | [R$ 11.565](https://www.google.com/travel/flights?hl=en&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAzLTA1agcIARIDR1JVcgcIARIDTUNPGh4SCjIwMjctMDMtMTlqBwgBEgNNQ09yBwgBEgNHUlVAAUABQAJIAXABmAEB&tfu=EgIIAQ) | COPA | 1 | 🔴 alto | 2026-12-10 |
-| 05/03/2027 | 16/03/2027 | 11 | [R$ 11.740](https://www.google.com/travel/flights?hl=en&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAzLTA1agcIARIDR1JVcgcIARIDTUNPGh4SCjIwMjctMDMtMTZqBwgBEgNNQ09yBwgBEgNHUlVAAUABQAJIAXABmAEB&tfu=EgIIAQ) | COPA | 1 | 🔴 alto | 2026-12-09 |
-| 05/03/2027 | 17/03/2027 | 12 | [R$ 11.740](https://www.google.com/travel/flights?hl=en&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAzLTA1agcIARIDR1JVcgcIARIDTUNPGh4SCjIwMjctMDMtMTdqBwgBEgNNQ09yBwgBEgNHUlVAAUABQAJIAXABmAEB&tfu=EgIIAQ) | COPA | 1 | 🔴 alto | 2026-12-09 |
 | 16/04/2027 | 01/05/2027 | 15 | [R$ 11.942](https://www.google.com/travel/flights?hl=en&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTA0LTE2agcIARIDR1JVcgcIARIDTUNPGh4SCjIwMjctMDUtMDFqBwgBEgNNQ09yBwgBEgNHUlVAAUABQAJIAXABmAEB&tfu=EgIIAQ) | Avianca | 1 | 🟡 normal | 2026-12-15 |
+| 28/07/2027 | 08/08/2027 | 11 | [R$ 12.104](https://www.google.com/travel/flights?hl=en&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTA3LTI4agcIARIDR1JVcgcIARIDTUNPGh4SCjIwMjctMDgtMDhqBwgBEgNNQ09yBwgBEgNHUlVAAUABQAJIAXABmAEB&tfu=EgIIAQ) | United | 1 | 🔴 alto | 2026-12-24 |
 | 31/07/2027 | 16/08/2027 | 16 | [R$ 14.008](https://www.google.com/travel/flights?hl=en&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTA3LTMxagcIARIDR1JVcgcIARIDTUNPGh4SCjIwMjctMDgtMTZqBwgBEgNNQ09yBwgBEgNHUlVAAUABQAJIAXABmAEB&tfu=EgIIAQ) | Avianca | 1 | 🔴 alto | 2026-12-18 |
 | 27/12/2026 | 07/01/2027 | 11 | [R$ 14.233](https://www.google.com/travel/flights?hl=en&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTI3agcIARIDR1JVcgcIARIDTUNPGh4SCjIwMjctMDEtMDdqBwgBEgNNQ09yBwgBEgNHUlVAAUABQAJIAXABmAEB&tfu=EgIIAQ) | American | 2 | 🟡 normal | 2026-12-20 |
+| 29/12/2026 | 09/01/2027 | 11 | [R$ 14.344](https://www.google.com/travel/flights?hl=en&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTI5agcIARIDR1JVcgcIARIDTUNPGh4SCjIwMjctMDEtMDlqBwgBEgNNQ09yBwgBEgNHUlVAAUABQAJIAXABmAEB&tfu=EgIIAQ) | United | 1 | 🟡 normal | 2026-12-23 |
 
 ### Varredura Aviasales: menor preço por pessoa em cada mês de ida
-_4 combinações encontradas em 2026-12-23. Estimativa para 1 adulto; o total real vem da conferência no Google._
+_4 combinações encontradas em 2026-12-24. Estimativa para 1 adulto; o total real vem da conferência no Google._
 
 | Mês | Por pessoa | Total estimado | Ida → Volta |
 |---|---|---|---|
 | dez/2026 | R$ 5.602 | ~R$ 16.806 | 29/12/2026 → 09/01/2027 |
 | fev/2027 | R$ 3.708 | ~R$ 11.124 | 26/02/2027 → 10/03/2027 |
 | mar/2027 | R$ 3.817 | ~R$ 11.451 | 02/03/2027 → 18/03/2027 |
+| jul/2027 | R$ 4.894 | ~R$ 14.682 | 28/07/2027 → 08/08/2027 |
 
 ## Bariloche
 
@@ -86,25 +87,23 @@ GRU → LIS · 10 dias · qualquer data · 2 adultos + 1 criança
 | 15/03/2027 | 25/03/2027 | 10 | [R$ 11.875](https://www.google.com/travel/flights?hl=en&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAzLTE1agcIARIDR1JVcgcIARIDTElTGh4SCjIwMjctMDMtMjVqBwgBEgNMSVNyBwgBEgNHUlVAAUABQAJIAXABmAEB&tfu=EgIIAQ) | Gol | 2 | 🟡 normal | 2026-12-23 |
 | 22/03/2027 | 01/04/2027 | 10 | [R$ 11.924](https://www.google.com/travel/flights?hl=en&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAzLTIyagcIARIDR1JVcgcIARIDTElTGh4SCjIwMjctMDQtMDFqBwgBEgNMSVNyBwgBEgNHUlVAAUABQAJIAXABmAEB&tfu=EgIIAQ) | Gol | 2 | 🟡 normal | 2026-12-22 |
 | 19/02/2027 | 01/03/2027 | 10 | [R$ 12.174](https://www.google.com/travel/flights?hl=en&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAyLTE5agcIARIDR1JVcgcIARIDTElTGh4SCjIwMjctMDMtMDFqBwgBEgNMSVNyBwgBEgNHUlVAAUABQAJIAXABmAEB&tfu=EgIIAQ) | Royal Air Maroc | 1 | 🟡 normal | 2026-12-12 |
+| 26/04/2027 | 06/05/2027 | 10 | [R$ 12.210](https://www.google.com/travel/flights?hl=en&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTA0LTI2agcIARIDR1JVcgcIARIDTElTGh4SCjIwMjctMDUtMDZqBwgBEgNMSVNyBwgBEgNHUlVAAUABQAJIAXABmAEB&tfu=EgIIAQ) | Gol | 1 | 🟢 baixo | 2026-12-24 |
 | 23/02/2027 | 05/03/2027 | 10 | [R$ 12.231](https://www.google.com/travel/flights?hl=en&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAyLTIzagcIARIDR1JVcgcIARIDTElTGh4SCjIwMjctMDMtMDVqBwgBEgNMSVNyBwgBEgNHUlVAAUABQAJIAXABmAEB&tfu=EgIIAQ) | KLM, Transavia | 1 | 🟡 normal | 2026-12-16 |
 | 22/02/2027 | 04/03/2027 | 10 | [R$ 12.357](https://www.google.com/travel/flights?hl=en&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAyLTIyagcIARIDR1JVcgcIARIDTElTGh4SCjIwMjctMDMtMDRqBwgBEgNMSVNyBwgBEgNHUlVAAUABQAJIAXABmAEB&tfu=EgIIAQ) | KLM | 1 | 🟡 normal | 2026-12-20 |
-| 10/02/2027 | 20/02/2027 | 10 | [R$ 12.516](https://www.google.com/travel/flights?hl=en&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAyLTEwagcIARIDR1JVcgcIARIDTElTGh4SCjIwMjctMDItMjBqBwgBEgNMSVNyBwgBEgNHUlVAAUABQAJIAXABmAEB&tfu=EgIIAQ) | Tap Air Portugal | 0 | 🟡 normal | 2026-12-20 |
 | 18/02/2027 | 28/02/2027 | 10 | [R$ 12.595](https://www.google.com/travel/flights?hl=en&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAyLTE4agcIARIDR1JVcgcIARIDTElTGh4SCjIwMjctMDItMjhqBwgBEgNMSVNyBwgBEgNHUlVAAUABQAJIAXABmAEB&tfu=EgIIAQ) | Royal Air Maroc | 1 | 🟡 normal | 2026-12-22 |
 | 01/03/2027 | 11/03/2027 | 10 | [R$ 12.740](https://www.google.com/travel/flights?hl=en&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAzLTAxagcIARIDR1JVcgcIARIDTElTGh4SCjIwMjctMDMtMTFqBwgBEgNMSVNyBwgBEgNHUlVAAUABQAJIAXABmAEB&tfu=EgIIAQ) | Air Europa | 1 | 🟡 normal | 2026-12-11 |
-| 26/04/2027 | 06/05/2027 | 10 | [R$ 12.778](https://www.google.com/travel/flights?hl=en&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTA0LTI2agcIARIDR1JVcgcIARIDTElTGh4SCjIwMjctMDUtMDZqBwgBEgNMSVNyBwgBEgNHUlVAAUABQAJIAXABmAEB&tfu=EgIIAQ) | Tap Air Portugal | 1 | 🟡 normal | 2026-12-21 |
+| 10/02/2027 | 20/02/2027 | 10 | [R$ 13.020](https://www.google.com/travel/flights?hl=en&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAyLTEwagcIARIDR1JVcgcIARIDTElTGh4SCjIwMjctMDItMjBqBwgBEgNMSVNyBwgBEgNHUlVAAUABQAJIAXABmAEB&tfu=EgIIAQ) | Air France | 1 | 🟡 normal | 2026-12-24 |
 | 20/01/2027 | 30/01/2027 | 10 | [R$ 18.288](https://www.google.com/travel/flights?hl=en&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTIwagcIARIDR1JVcgcIARIDTElTGh4SCjIwMjctMDEtMzBqBwgBEgNMSVNyBwgBEgNHUlVAAUABQAJIAXABmAEB&tfu=EgIIAQ) | LATAM | 0 | 🟡 normal | 2026-12-16 |
 
 ### Varredura Aviasales: menor preço por pessoa em cada mês de ida
-_9 combinações encontradas em 2026-12-23. Estimativa para 1 adulto; o total real vem da conferência no Google._
+_7 combinações encontradas em 2026-12-24. Estimativa para 1 adulto; o total real vem da conferência no Google._
 
 | Mês | Por pessoa | Total estimado | Ida → Volta |
 |---|---|---|---|
-| jan/2027 | R$ 6.726 | ~R$ 20.178 | 15/01/2027 → 25/01/2027 |
 | fev/2027 | R$ 4.052 | ~R$ 12.156 | 18/02/2027 → 28/02/2027 |
-| mar/2027 | R$ 4.050 | ~R$ 12.150 | 10/03/2027 → 20/03/2027 |
+| mar/2027 | R$ 4.056 | ~R$ 12.168 | 10/03/2027 → 20/03/2027 |
 | abr/2027 | R$ 4.028 | ~R$ 12.084 | 26/04/2027 → 06/05/2027 |
 | jul/2027 | R$ 5.689 | ~R$ 17.067 | 11/07/2027 → 21/07/2027 |
-| set/2027 | R$ 5.562 | ~R$ 16.686 | 09/09/2027 → 19/09/2027 |
 
 ## Ushuaia
 
@@ -124,17 +123,17 @@ GRU → USH · 7 dias · qualquer data · 2 adultos + 1 criança
 | 20/09/2027 | 27/09/2027 | 7 | [R$ 8.444](https://www.google.com/travel/flights?hl=en&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTA5LTIwagcIARIDR1JVcgcIARIDVVNIGh4SCjIwMjctMDktMjdqBwgBEgNVU0hyBwgBEgNHUlVAAUABQAJIAXABmAEB&tfu=EgIIAQ) | Aerolineas Argentinas | 1 | 🟡 normal | 2026-12-23 |
 | 18/09/2027 | 25/09/2027 | 7 | [R$ 8.469](https://www.google.com/travel/flights?hl=en&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTA5LTE4agcIARIDR1JVcgcIARIDVVNIGh4SCjIwMjctMDktMjVqBwgBEgNVU0hyBwgBEgNHUlVAAUABQAJIAXABmAEB&tfu=EgIIAQ) | Aerolineas Argentinas | 1 | 🟡 normal | 2026-12-19 |
 | 02/05/2027 | 09/05/2027 | 7 | [R$ 8.469](https://www.google.com/travel/flights?hl=en&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTA1LTAyagcIARIDR1JVcgcIARIDVVNIGh4SCjIwMjctMDUtMDlqBwgBEgNVU0hyBwgBEgNHUlVAAUABQAJIAXABmAEB&tfu=EgIIAQ) | Aerolineas Argentinas | 1 | 🟡 normal | 2026-12-21 |
+| 22/05/2027 | 29/05/2027 | 7 | [R$ 8.570](https://www.google.com/travel/flights?hl=en&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTA1LTIyagcIARIDR1JVcgcIARIDVVNIGh4SCjIwMjctMDUtMjlqBwgBEgNVU0hyBwgBEgNHUlVAAUABQAJIAXABmAEB&tfu=EgIIAQ) | Aerolineas Argentinas | 1 | 🟡 normal | 2026-12-24 |
 | 10/04/2027 | 17/04/2027 | 7 | [R$ 8.597](https://www.google.com/travel/flights?hl=en&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTA0LTEwagcIARIDR1JVcgcIARIDVVNIGh4SCjIwMjctMDQtMTdqBwgBEgNVU0hyBwgBEgNHUlVAAUABQAJIAXABmAEB&tfu=EgIIAQ) | Aerolineas Argentinas | 1 | 🟡 normal | 2026-12-17 |
-| 09/08/2027 | 16/08/2027 | 7 | [R$ 8.821](https://www.google.com/travel/flights?hl=en&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTA4LTA5agcIARIDR1JVcgcIARIDVVNIGh4SCjIwMjctMDgtMTZqBwgBEgNVU0hyBwgBEgNHUlVAAUABQAJIAXABmAEB&tfu=EgIIAQ) | Aerolineas Argentinas | 1 | 🟡 normal | 2026-12-09 |
 | 15/07/2027 | 22/07/2027 | 7 | [R$ 8.999](https://www.google.com/travel/flights?hl=en&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTA3LTE1agcIARIDR1JVcgcIARIDVVNIGh4SCjIwMjctMDctMjJqBwgBEgNVU0hyBwgBEgNHUlVAAUABQAJIAXABmAEB&tfu=EgIIAQ) | Aerolineas Argentinas | 1 | 🟢 baixo | 2026-12-11 |
 | 16/02/2027 | 23/02/2027 | 7 | [R$ 9.534](https://www.google.com/travel/flights?hl=en&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAyLTE2agcIARIDR1JVcgcIARIDVVNIGh4SCjIwMjctMDItMjNqBwgBEgNVU0hyBwgBEgNHUlVAAUABQAJIAXABmAEB&tfu=EgIIAQ) | Aerolineas Argentinas | 1 | 🟡 normal | 2026-12-22 |
+| 20/02/2027 | 27/02/2027 | 7 | [R$ 10.425](https://www.google.com/travel/flights?hl=en&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAyLTIwagcIARIDR1JVcgcIARIDVVNIGh4SCjIwMjctMDItMjdqBwgBEgNVU0hyBwgBEgNHUlVAAUABQAJIAXABmAEB&tfu=EgIIAQ) | Aerolineas Argentinas | 1 | 🟡 normal | 2026-12-24 |
 | 17/12/2026 | 24/12/2026 | 7 | [R$ 10.605](https://www.google.com/travel/flights?hl=en&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTE3agcIARIDR1JVcgcIARIDVVNIGh4SCjIwMjYtMTItMjRqBwgBEgNVU0hyBwgBEgNHUlVAAUABQAJIAXABmAEB&tfu=EgIIAQ) | Aerolineas Argentinas | 1 | 🟡 normal | 2026-12-12 |
 | 24/01/2027 | 31/01/2027 | 7 | [R$ 11.730](https://www.google.com/travel/flights?hl=en&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTI0agcIARIDR1JVcgcIARIDVVNIGh4SCjIwMjctMDEtMzFqBwgBEgNVU0hyBwgBEgNHUlVAAUABQAJIAXABmAEB&tfu=EgIIAQ) | Aerolineas Argentinas | 1 | 🟡 normal | 2026-12-20 |
-| 07/01/2027 | 14/01/2027 | 7 | [R$ 11.885](https://www.google.com/travel/flights?hl=en&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTA3agcIARIDR1JVcgcIARIDVVNIGh4SCjIwMjctMDEtMTRqBwgBEgNVU0hyBwgBEgNHUlVAAUABQAJIAXABmAEB&tfu=EgIIAQ) | Aerolineas Argentinas | 1 | 🟡 normal | 2026-12-13 |
 
 ### Varredura Aviasales: menor preço por pessoa em cada mês de ida
-_1 combinações encontradas em 2026-12-23. Estimativa para 1 adulto; o total real vem da conferência no Google._
+_1 combinações encontradas em 2026-12-24. Estimativa para 1 adulto; o total real vem da conferência no Google._
 
 | Mês | Por pessoa | Total estimado | Ida → Volta |
 |---|---|---|---|
-| fev/2027 | R$ 3.546 | ~R$ 10.638 | 16/02/2027 → 23/02/2027 |
+| fev/2027 | R$ 3.020 | ~R$ 9.060 | 16/02/2027 → 23/02/2027 |
